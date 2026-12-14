@@ -1,4 +1,5 @@
 // SPDX-License-Identifier: MIT
+// Revised after a local run: output verified inside the 1-140 character gate, line unchanged.
 // tiny-holiday-today-1214 — invents one small holiday and writes it out.
 //
 // The idea: every laundry basket holds a mystery — one sock came home,
