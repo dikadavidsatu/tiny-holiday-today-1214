@@ -1,0 +1,1 @@
+{"description":"One tiny invented holiday for today, written to entry.txt for make.fun.","engines":{"node":">=22"},"license":"MIT","name":"tiny-holiday-today-1214","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
